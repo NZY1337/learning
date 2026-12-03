@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ESNext"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "paths": {
+      "@arrays/*": ["./01-arrays/exercises/*"],
+      "@objects/*": ["./02-objects-maps-sets/exercises/*"]
+    }
+  },
+  "include": ["01-arrays", "02-objects-maps-sets", "vitest.config.ts"]
+}

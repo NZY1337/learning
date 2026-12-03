@@ -1,0 +1,20 @@
+{
+  "name": "js-data-structures",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Teorie + exerciții de interviu pentru Arrays, Objects, Map și Set în TypeScript",
+  "scripts": {
+    "test": "vitest",
+    "play": "node --watch 01-arrays/play.ts",
+    "test:arrays": "vitest 01-arrays",
+    "test:objects": "vitest 02-objects-maps-sets",
+    "test:solutions": "SOLUTIONS=1 vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.4"
+  }
+}
